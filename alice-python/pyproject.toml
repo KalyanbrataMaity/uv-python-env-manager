@@ -1,0 +1,22 @@
+[project]
+name = "alice"
+version = "0.1.0"
+description = "Alice's personal Python project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.0",
+    "rich>=14.2.0",
+]
+
+[project.scripts]
+alice = "alice.cli:cli"
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+namespace = true
+module-name = "alice"
+module-root = ""
